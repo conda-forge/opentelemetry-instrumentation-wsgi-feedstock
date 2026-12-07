@@ -1,5 +1,5 @@
 {% set name = "opentelemetry-instrumentation-wsgi" %}
-{% set version = "0.66b3" %}
+{% set version = "0.67b1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/opentelemetry_instrumentation_wsgi-{{ version }}.tar.gz
-  sha256: 829ec87ab46bd36da4cab51eb1bb1fb7878becd1bd05dd4d56acdf2872ccc917
+  sha256: 38d26fa948603115dabca8578da121f6499a435c58523f201783568c112db851
 
 build:
   noarch: python
@@ -22,9 +22,9 @@ requirements:
   run:
     - python >={{ python_min }}
     - opentelemetry-api ~=1.12
-    - opentelemetry-instrumentation ==0.66b3
-    - opentelemetry-semantic-conventions ==0.66b3
-    - opentelemetry-util-http ==0.66b3
+    - opentelemetry-instrumentation ==0.67b1
+    - opentelemetry-semantic-conventions ==0.67b1
+    - opentelemetry-util-http ==0.67b1
 
 test:
   imports:
